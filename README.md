@@ -5,7 +5,6 @@ exports in one place. It is built with Next.js, React, TypeScript, Tailwind CSS 
 Radix UI.
 
 > A working reference compiled from the Houdini Figma files. Not an official Ajaib publication.
-> Keep this repository private: it contains Ajaib design tokens and logos.
 
 ## What's inside
 
