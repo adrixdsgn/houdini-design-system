@@ -16,7 +16,7 @@ export default function DocsLayout({ children }: { children: React.ReactNode }) 
     <SidebarProvider>
       <AppSidebar components={components} />
       <SidebarInset className="min-w-0">
-        <header className="sticky top-0 z-10 flex h-14 items-center gap-2 border-b bg-background px-4">
+        <header className="sticky top-0 z-40 flex h-14 items-center gap-2 border-b bg-background px-4">
           <SidebarTrigger />
           <Separator orientation="vertical" className="h-4! self-center!" />
           <Search entries={searchIndex()} />
