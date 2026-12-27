@@ -4,6 +4,7 @@ import Link from "next/link"
 import { usePathname } from "next/navigation"
 import { ChevronRight } from "lucide-react"
 
+import { Brand } from "@/components/docs/brand"
 import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "@/components/ui/collapsible"
 import {
   Sidebar,
@@ -50,8 +51,8 @@ export function AppSidebar({ components }: { components: ComponentLink[] }) {
   return (
     <Sidebar>
       <SidebarHeader>
-        <Link href="/" className="px-2 py-2 text-lg font-black">
-          Houdini <span className="text-xs font-bold text-muted-foreground">BETA</span>
+        <Link href="/" className="px-2 py-2" aria-label="Houdini Beta, home">
+          <Brand />
         </Link>
       </SidebarHeader>
       <SidebarContent>

@@ -106,5 +106,117 @@
   "name": "coachmark",
   "title": "Coachmark",
   "dependencies": []
+ },
+ {
+  "name": "avatar",
+  "title": "Avatar",
+  "dependencies": [
+   "class-variance-authority",
+   "radix-ui"
+  ]
+ },
+ {
+  "name": "badge",
+  "title": "Badge",
+  "dependencies": [
+   "class-variance-authority",
+   "lucide-react"
+  ]
+ },
+ {
+  "name": "overlay",
+  "title": "Overlay",
+  "dependencies": []
+ },
+ {
+  "name": "bottom-sheet",
+  "title": "Bottom Sheet",
+  "dependencies": [
+   "radix-ui",
+   "lucide-react"
+  ]
+ },
+ {
+  "name": "slider",
+  "title": "Slider",
+  "dependencies": [
+   "radix-ui"
+  ]
+ },
+ {
+  "name": "asset-identifier",
+  "title": "Asset Identifier",
+  "dependencies": []
+ },
+ {
+  "name": "list-item",
+  "title": "List Item",
+  "dependencies": []
+ },
+ {
+  "name": "empty-state",
+  "title": "Empty State",
+  "dependencies": []
+ },
+ {
+  "name": "top-bar",
+  "title": "Top Bar",
+  "dependencies": [
+   "class-variance-authority"
+  ]
+ },
+ {
+  "name": "carousel-indicator",
+  "title": "Carousel Indicator",
+  "dependencies": []
+ },
+ {
+  "name": "navigation-bar",
+  "title": "Navigation Bar",
+  "dependencies": [
+   "radix-ui"
+  ]
+ },
+ {
+  "name": "beard",
+  "title": "Beard",
+  "dependencies": [
+   "lucide-react"
+  ]
+ },
+ {
+  "name": "shortcut-item",
+  "title": "Shortcut Item",
+  "dependencies": []
+ },
+ {
+  "name": "top-area",
+  "title": "Top Area",
+  "dependencies": [
+   "lucide-react"
+  ]
+ },
+ {
+  "name": "asset-card",
+  "title": "Asset Card",
+  "dependencies": []
+ },
+ {
+  "name": "docked-button",
+  "title": "Docked Button",
+  "dependencies": []
+ },
+ {
+  "name": "order-form",
+  "title": "Order Form",
+  "dependencies": [
+   "radix-ui",
+   "lucide-react"
+  ]
+ },
+ {
+  "name": "state-template",
+  "title": "State Template",
+  "dependencies": []
  }
 ]

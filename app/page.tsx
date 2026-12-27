@@ -1,39 +1,42 @@
 import Link from "next/link"
 
-import { Button } from "@/components/ui/button"
-import { logos } from "@/lib/data"
+import { Hero } from "@/components/cover/hero"
+import { Brand } from "@/components/docs/brand"
+import { Search } from "@/components/docs/search"
+import { ThemeToggle } from "@/components/docs/theme-toggle"
+import { searchIndex } from "@/lib/search-index"
+import "@/components/cover/cover.css"
+
+const SECTIONS = [
+  ["Get Started", "/overview"],
+  ["Foundations", "/foundations/color"],
+  ["Components", "/components"],
+  ["Assets", "/assets/logos"],
+  ["Resources", "/resources/export"],
+]
 
 export default function Home() {
-  const mark = logos.find((l) => l.group === "Ajaib Logo" && l.name.startsWith("Icon Logo") && l.variant === "Color=White")
-
   return (
-    <main className="relative flex min-h-svh flex-col justify-center overflow-hidden bg-[#02225d] px-6 py-16 text-white sm:px-20">
-      <div
-        aria-hidden
-        className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle,#ffffff24_1.2px,transparent_1.8px)] bg-size-[28px_28px]"
-      />
-      <div className="relative max-w-3xl">
-        {mark && (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img src={`/logos/${mark.file}`} alt="Ajaib" className="mb-8 h-12 w-auto" />
-        )}
-        <h1 className="text-[clamp(3rem,9vw,7rem)] leading-[1.02] font-black tracking-tight">
-          Houdini
-          <br />
-          Design <span className="text-[#6ea8ff]">System.</span>
-        </h1>
-        <p className="mt-8 max-w-md text-lg text-[#c3c9da]">
-          Color, type, spacing, components and logos in one place, so design and engineering build from the same source.
-        </p>
-        <div className="mt-8 flex flex-wrap gap-3">
-          <Button asChild size="lg" className="h-11 rounded-full bg-white px-8 font-bold text-[#02225d] hover:bg-white/90">
-            <Link href="/overview">Get started</Link>
-          </Button>
-          <Button asChild size="lg" variant="ghost" className="h-11 rounded-full border border-white/50 px-8 font-bold text-white hover:bg-white/10 hover:text-white">
-            <Link href="/components">Browse components</Link>
-          </Button>
+    <div className="hds-cover">
+      <header className="top">
+        <Link className="brandmark" href="/">
+          <Brand onDark />
+        </Link>
+        <nav className="tabs" aria-label="Sections">
+          {SECTIONS.map(([title, href]) => (
+            <Link key={href} href={href}>{title}</Link>
+          ))}
+        </nav>
+        <div className="tools">
+          <Search entries={searchIndex()} />
+          <ThemeToggle />
         </div>
-      </div>
-    </main>
+      </header>
+      <Hero mark="/logos/icon-logo-color-blue.svg" />
+      <footer className="cfoot">
+        <span>A working reference compiled from the Houdini Figma files. Not an official Ajaib publication.</span>
+        <span>© 2026 This live document built by Adri · <a href="https://adrixdesign.com" className="underline underline-offset-2 hover:text-white">adrixdesign.com</a></span>
+      </footer>
+    </div>
   )
 }

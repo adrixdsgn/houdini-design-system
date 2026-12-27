@@ -792,6 +792,262 @@
           "target": "components/houdini/coachmark.tsx"
         }
       ]
+    },
+    {
+      "name": "avatar",
+      "type": "registry:component",
+      "title": "Avatar",
+      "dependencies": [
+        "class-variance-authority",
+        "radix-ui"
+      ],
+      "files": [
+        {
+          "path": "components/houdini/avatar.tsx",
+          "type": "registry:component",
+          "target": "components/houdini/avatar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "badge",
+      "type": "registry:component",
+      "title": "Badge",
+      "dependencies": [
+        "class-variance-authority",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "components/houdini/badge.tsx",
+          "type": "registry:component",
+          "target": "components/houdini/badge.tsx"
+        }
+      ]
+    },
+    {
+      "name": "overlay",
+      "type": "registry:component",
+      "title": "Overlay",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "components/houdini/overlay.tsx",
+          "type": "registry:component",
+          "target": "components/houdini/overlay.tsx"
+        }
+      ]
+    },
+    {
+      "name": "bottom-sheet",
+      "type": "registry:component",
+      "title": "Bottom Sheet",
+      "dependencies": [
+        "radix-ui",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "components/houdini/bottom-sheet.tsx",
+          "type": "registry:component",
+          "target": "components/houdini/bottom-sheet.tsx"
+        }
+      ]
+    },
+    {
+      "name": "slider",
+      "type": "registry:component",
+      "title": "Slider",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "files": [
+        {
+          "path": "components/houdini/slider.tsx",
+          "type": "registry:component",
+          "target": "components/houdini/slider.tsx"
+        }
+      ]
+    },
+    {
+      "name": "asset-identifier",
+      "type": "registry:component",
+      "title": "Asset Identifier",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "components/houdini/asset-identifier.tsx",
+          "type": "registry:component",
+          "target": "components/houdini/asset-identifier.tsx"
+        }
+      ]
+    },
+    {
+      "name": "list-item",
+      "type": "registry:component",
+      "title": "List Item",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "components/houdini/list-item.tsx",
+          "type": "registry:component",
+          "target": "components/houdini/list-item.tsx"
+        }
+      ]
+    },
+    {
+      "name": "empty-state",
+      "type": "registry:component",
+      "title": "Empty State",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "components/houdini/empty-state.tsx",
+          "type": "registry:component",
+          "target": "components/houdini/empty-state.tsx"
+        }
+      ]
+    },
+    {
+      "name": "top-bar",
+      "type": "registry:component",
+      "title": "Top Bar",
+      "dependencies": [
+        "class-variance-authority"
+      ],
+      "files": [
+        {
+          "path": "components/houdini/top-bar.tsx",
+          "type": "registry:component",
+          "target": "components/houdini/top-bar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "carousel-indicator",
+      "type": "registry:component",
+      "title": "Carousel Indicator",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "components/houdini/carousel-indicator.tsx",
+          "type": "registry:component",
+          "target": "components/houdini/carousel-indicator.tsx"
+        }
+      ]
+    },
+    {
+      "name": "navigation-bar",
+      "type": "registry:component",
+      "title": "Navigation Bar",
+      "dependencies": [
+        "radix-ui"
+      ],
+      "files": [
+        {
+          "path": "components/houdini/navigation-bar.tsx",
+          "type": "registry:component",
+          "target": "components/houdini/navigation-bar.tsx"
+        }
+      ]
+    },
+    {
+      "name": "beard",
+      "type": "registry:component",
+      "title": "Beard",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "components/houdini/beard.tsx",
+          "type": "registry:component",
+          "target": "components/houdini/beard.tsx"
+        }
+      ]
+    },
+    {
+      "name": "shortcut-item",
+      "type": "registry:component",
+      "title": "Shortcut Item",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "components/houdini/shortcut-item.tsx",
+          "type": "registry:component",
+          "target": "components/houdini/shortcut-item.tsx"
+        }
+      ]
+    },
+    {
+      "name": "top-area",
+      "type": "registry:component",
+      "title": "Top Area",
+      "dependencies": [
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "components/houdini/top-area.tsx",
+          "type": "registry:component",
+          "target": "components/houdini/top-area.tsx"
+        }
+      ]
+    },
+    {
+      "name": "asset-card",
+      "type": "registry:component",
+      "title": "Asset Card",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "components/houdini/asset-card.tsx",
+          "type": "registry:component",
+          "target": "components/houdini/asset-card.tsx"
+        }
+      ]
+    },
+    {
+      "name": "docked-button",
+      "type": "registry:component",
+      "title": "Docked Button",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "components/houdini/docked-button.tsx",
+          "type": "registry:component",
+          "target": "components/houdini/docked-button.tsx"
+        }
+      ]
+    },
+    {
+      "name": "order-form",
+      "type": "registry:component",
+      "title": "Order Form",
+      "dependencies": [
+        "radix-ui",
+        "lucide-react"
+      ],
+      "files": [
+        {
+          "path": "components/houdini/order-form.tsx",
+          "type": "registry:component",
+          "target": "components/houdini/order-form.tsx"
+        }
+      ]
+    },
+    {
+      "name": "state-template",
+      "type": "registry:component",
+      "title": "State Template",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "components/houdini/state-template.tsx",
+          "type": "registry:component",
+          "target": "components/houdini/state-template.tsx"
+        }
+      ]
     }
   ]
 }
