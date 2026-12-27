@@ -1,0 +1,2177 @@
+[
+ {
+  "page": "Alert",
+  "items": [
+   {
+    "id": "2882:11342",
+    "name": "Alert",
+    "variants": 16,
+    "props": {
+     "Label": "TEXT",
+     "Action Label": "TEXT",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Variant": [
+      "Close",
+      "Link Action"
+     ],
+     "State": [
+      "Success",
+      "Warning",
+      "Error",
+      "Neutral"
+     ]
+    },
+    "desc": "Alert inform users of a process that and app has performed or will performed. They appear temporarily around 5 seconds towards the bottom of the screen."
+   }
+  ]
+ },
+ {
+  "page": "Avatar",
+  "items": [
+   {
+    "id": "1263:6876",
+    "name": "Avatar",
+    "variants": 19,
+    "props": {
+     "Variant": [
+      "Female-01",
+      "Female-02",
+      "Female-03",
+      "Female-04",
+      "Female-05",
+      "Female-06",
+      "Male-01",
+      "Male-02",
+      "Male-03",
+      "Male-04",
+      "Male-05",
+      "Male-06",
+      "Silhouette - Banking",
+      "Silhouette - Crypto",
+      "Silhouette - Main",
+      "Silhouette - Premium",
+      "Ajaib",
+      "CNBC (News)",
+      "Initial"
+     ]
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Badge",
+  "items": [
+   {
+    "id": "1778:7513",
+    "name": "Prime",
+    "variants": 1,
+    "props": {
+     "Locked": "BOOLEAN"
+    },
+    "desc": null
+   },
+   {
+    "id": "2180:8328",
+    "name": "Notasi",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   },
+   {
+    "id": "4414:4954",
+    "name": "Label_Counter",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   },
+   {
+    "id": "2941:11411",
+    "name": "Hadiah",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   },
+   {
+    "id": "3618:15015",
+    "name": "Order_Badge",
+    "variants": 4,
+    "props": {
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Type": [
+      "Beli",
+      "Jual"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "3933:15364",
+    "name": "Pocket+",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   },
+   {
+    "id": "4315:49",
+    "name": "Multiplier",
+    "variants": 4,
+    "props": {
+     "Size": [
+      "Large",
+      "Small"
+     ],
+     "Type": [
+      "DT",
+      "Margin"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "4316:319",
+    "name": "Campaign",
+    "variants": 2,
+    "props": {
+     "Size": [
+      "Large",
+      "Small"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "4317:366",
+    "name": "Badge/BuyingPower",
+    "variants": 4,
+    "props": {
+     "Type": [
+      "Margin",
+      "Cash Limit",
+      "Asset Limit",
+      "Cash v2"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "4741:1427",
+    "name": "Hadiah",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   },
+   {
+    "id": "4765:10473",
+    "name": "Asset_Badge",
+    "variants": 3,
+    "props": {
+     "Type": [
+      "Gov. Bond",
+      "Corp. Bond",
+      "MF"
+     ]
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Label",
+  "items": [
+   {
+    "id": "4744:9920",
+    "name": "Comp/Label",
+    "variants": 52,
+    "props": {
+     "Style": [
+      "Neutral",
+      "Green",
+      "Yellow",
+      "Yellow Subdued",
+      "Yellow Variant",
+      "Blue",
+      "Slate Gray",
+      "Ajaib Blue",
+      "Ajaib Kripto Subdued",
+      "Red",
+      "Ajaib Blue Subdued",
+      "Red Variant",
+      "Neutral Subdued"
+     ],
+     "Show_Icon": [
+      "Yes",
+      "No"
+     ],
+     "Bold": [
+      "Yes",
+      "No"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "4779:6209",
+    "name": "Label/Asset_Identifier",
+    "variants": 4,
+    "props": {
+     "Asset Type": [
+      "Bond",
+      "Coin",
+      "MF",
+      "Stock"
+     ]
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Button - Label",
+  "items": [
+   {
+    "id": "1020:663",
+    "name": "Filled Button",
+    "variants": 18,
+    "props": {
+     "     ↳ Label": "TEXT",
+     "     ↳ Leading Icon": "INSTANCE_SWAP",
+     "Show Label": "BOOLEAN",
+     "     ↳ Trailing Icon": "INSTANCE_SWAP",
+     "Show Leading Icon": "BOOLEAN",
+     "Show Trailing Icon": "BOOLEAN",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "State": [
+      "Default",
+      "Pressed",
+      "Disabled"
+     ],
+     "Size": [
+      "48px",
+      "40px",
+      "32px"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "1035:749",
+    "name": "Sell Button",
+    "variants": 18,
+    "props": {
+     "     ↳ Label": "TEXT",
+     "     ↳ Leading Icon": "INSTANCE_SWAP",
+     "Show Label": "BOOLEAN",
+     "     ↳ Trailing Icon": "INSTANCE_SWAP",
+     "Show Leading Icon": "BOOLEAN",
+     "Show Trailing Icon": "BOOLEAN",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "State": [
+      "Default",
+      "Pressed",
+      "Disabled"
+     ],
+     "Size": [
+      "48px",
+      "40px",
+      "32px"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "1032:536",
+    "name": "Outline Button",
+    "variants": 18,
+    "props": {
+     "     ↳ Label": "TEXT",
+     "     ↳ Leading Icon": "INSTANCE_SWAP",
+     "Show Label": "BOOLEAN",
+     "     ↳ Trailing Icon": "INSTANCE_SWAP",
+     "Show Leading Icon": "BOOLEAN",
+     "Show Trailing Icon": "BOOLEAN",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "State": [
+      "Default",
+      "Pressed",
+      "Disabled"
+     ],
+     "Size": [
+      "48px",
+      "40px",
+      "32px"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "3025:13927",
+    "name": "Neutral Button",
+    "variants": 18,
+    "props": {
+     "     ↳ Label": "TEXT",
+     "     ↳ Leading Icon": "INSTANCE_SWAP",
+     "Show Label": "BOOLEAN",
+     "     ↳ Trailing Icon": "INSTANCE_SWAP",
+     "Show Leading Icon": "BOOLEAN",
+     "Show Trailing Icon": "BOOLEAN",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "State": [
+      "Default",
+      "Pressed",
+      "Disabled"
+     ],
+     "Size": [
+      "48px",
+      "40px",
+      "32px"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "7521:789",
+    "name": "Neutral Subtle Button",
+    "variants": 18,
+    "props": {
+     "     ↳ Label": "TEXT",
+     "     ↳ Leading Icon": "INSTANCE_SWAP",
+     "Show Label": "BOOLEAN",
+     "     ↳ Trailing Icon": "INSTANCE_SWAP",
+     "Show Leading Icon": "BOOLEAN",
+     "Show Trailing Icon": "BOOLEAN",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "State": [
+      "Default",
+      "Pressed",
+      "Disabled"
+     ],
+     "Size": [
+      "48px",
+      "40px",
+      "32px"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "1031:640",
+    "name": "Inverse Button",
+    "variants": 18,
+    "props": {
+     "     ↳ Label": "TEXT",
+     "Show Leading Icon": "BOOLEAN",
+     "Show Trailing Icon": "BOOLEAN",
+     "     ↳ Trailing Icon": "INSTANCE_SWAP",
+     "Show Label": "BOOLEAN",
+     "     ↳ Leading Icon": "INSTANCE_SWAP",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "State": [
+      "Default",
+      "Pressed",
+      "Disabled"
+     ],
+     "Size": [
+      "48px",
+      "40px",
+      "32px"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "1039:1999",
+    "name": "Critical Button",
+    "variants": 18,
+    "props": {
+     "     ↳ Label": "TEXT",
+     "Show Leading Icon": "BOOLEAN",
+     "Show Trailing Icon": "BOOLEAN",
+     "     ↳ Trailing Icon": "INSTANCE_SWAP",
+     "Show Label": "BOOLEAN",
+     "     ↳ Leading Icon": "INSTANCE_SWAP",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "State": [
+      "Default",
+      "Pressed",
+      "Disabled"
+     ],
+     "Size": [
+      "48px",
+      "40px",
+      "32px"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "1095:3742",
+    "name": "Floating Button",
+    "variants": 4,
+    "props": {
+     "Icon": "INSTANCE_SWAP",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "State": [
+      "Default",
+      "Pressed"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "4202:433",
+    "name": "Filter Button",
+    "variants": 8,
+    "props": {
+     "Show Filter": "BOOLEAN",
+     "Show Sort": "BOOLEAN",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "State": [
+      "Default",
+      "Filter On",
+      "Urutkan On",
+      "Filter+Urutkan On"
+     ]
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Button - Icon Only",
+  "items": [
+   {
+    "id": "4721:13828",
+    "name": "Button - Icon Only",
+    "variants": 108,
+    "props": {
+     "     ↳ Icon": "INSTANCE_SWAP",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Variant": [
+      "Filled",
+      "Outline",
+      "Inverse",
+      "Critical",
+      "Sell",
+      "Neutral"
+     ],
+     "Size": [
+      "48px",
+      "40px",
+      "32px"
+     ],
+     "State": [
+      "Default",
+      "Focus",
+      "Disabled"
+     ]
+    },
+    "desc": "Buttons allow users to make choices, take actions, and help guide around an interface with a single tap. Buttons also allows user to communicate actions that users can take. They are typically placed throughout your User Interface."
+   }
+  ]
+ },
+ {
+  "page": "Bottom Sheet",
+  "items": [
+   {
+    "id": "1044:3040",
+    "name": "Plain Bottom Sheet",
+    "variants": 2,
+    "props": {
+     "Size": [
+      "Short",
+      "Tall"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "1039:3125",
+    "name": "Sheet Header",
+    "variants": 4,
+    "props": {
+     "Show Header Sheet": "BOOLEAN",
+     "↳ Show Sub title": "BOOLEAN",
+     "↳ Show Close": "BOOLEAN",
+     "↳ Show Back": "BOOLEAN",
+     "↳ Show Title": "BOOLEAN",
+     "↳ Show Border": "BOOLEAN",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Fixed Height": [
+      "False",
+      "True"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "2307:13779",
+    "name": "Menu Bottom Sheet",
+    "variants": 2,
+    "props": {
+     "Show Icon": "BOOLEAN",
+     "Type": [
+      "Default",
+      "With description"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "4032:15980",
+    "name": "Filter Sort",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   },
+   {
+    "id": "4577:21694",
+    "name": "General Bottom Sheet",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Coachmark",
+  "items": [
+   {
+    "id": "1606:7349",
+    "name": "Coachmark",
+    "variants": 2,
+    "props": {
+     "Title": "TEXT",
+     "Description": "TEXT",
+     "Show Outline Button": "BOOLEAN",
+     "Show Description": "BOOLEAN",
+     "Show Title": "BOOLEAN",
+     "Show Indicator": "BOOLEAN",
+     "Pointer": [
+      "Bottom",
+      "Top"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "1606:7540",
+    "name": "Coachmark + Overlay",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Controls",
+  "items": [
+   {
+    "id": "1084:4442",
+    "name": "Radio",
+    "variants": 8,
+    "props": {
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Selected": [
+      "False",
+      "True"
+     ],
+     "State": [
+      "Enabled",
+      "Disabled"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "1084:4464",
+    "name": "Checkbox With Text",
+    "variants": 8,
+    "props": {
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Selected": [
+      "False",
+      "True"
+     ],
+     "State": [
+      "Enabled",
+      "Disabled"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "5128:4241",
+    "name": "Checkbox",
+    "variants": 12,
+    "props": {
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Type": [
+      "All Selected",
+      "Multiple Selected",
+      "Unselected"
+     ],
+     "State": [
+      "Enabled",
+      "Disabled"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "1084:4491",
+    "name": "Toggle Switch",
+    "variants": 16,
+    "props": {
+     "Show Leading Label": "BOOLEAN",
+     "Show Trailing Label": "BOOLEAN",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Switch Status": [
+      "Off",
+      "On"
+     ],
+     "Disabled": [
+      "Yes",
+      "No"
+     ],
+     "Size": [
+      "20px",
+      "16px"
+     ]
+    },
+    "desc": "You can use this component with its leading label, trailing label or just the toggle switch itself. \n\nYou also can change the typography used in the labels, just keep in mind to set the toggle as vertical center when the text height is larger than the toggle."
+   },
+   {
+    "id": "4409:46",
+    "name": "Slider",
+    "variants": 4,
+    "props": {
+     "Style": [
+      "1 Controller - Main",
+      "1 Controller - Adjusted",
+      "2 Controler - Main",
+      "2 Controller - Adjusted"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "4564:27822",
+    "name": "Segmented_Controls_BuySell",
+    "variants": 4,
+    "props": {
+     "Theme": [
+      "Dark",
+      "Light"
+     ],
+     "State": [
+      "Buy",
+      "Sell"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "4816:25457",
+    "name": "Segmented_Controls",
+    "variants": 8,
+    "props": {
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Style": [
+      "Neutral",
+      "Blue",
+      "Ajaib Kripto",
+      "Prime"
+     ]
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Slider [NEW]",
+  "items": [
+   {
+    "id": "6978:3559",
+    "name": "Stock Slider",
+    "variants": 8,
+    "props": {
+     "Style": [
+      "Blue",
+      "Yellow"
+     ],
+     "State": [
+      "Disabled",
+      "Blue Adjusted",
+      "Blue Adjusted 2",
+      "Blue Adjusted 3",
+      "Yellow Adjusted",
+      "Yellow Adjusted 2",
+      "Yellow Adjusted 3"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "6981:60",
+    "name": "Coin Slider",
+    "variants": 7,
+    "props": {
+     "State": [
+      "Disabled",
+      "Disabled Adjusted",
+      "Enabled",
+      "Enabled Adjusted",
+      "Enabled Adjusted 2",
+      "Enabled Adjusted 3",
+      "Enabled Adjusted 4"
+     ]
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Global Identifier",
+  "items": [
+   {
+    "id": "4742:9363",
+    "name": "Asset_Identifier/Stock",
+    "variants": 4,
+    "props": {
+     "Type": [
+      "Default",
+      "hasBadge"
+     ],
+     "Logo Size": [
+      "Large",
+      "Small"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "4742:9408",
+    "name": "Asset_Identifier/Bond",
+    "variants": 4,
+    "props": {
+     "Type": [
+      "Default",
+      "hasBadge"
+     ],
+     "LogoSize": [
+      "Large",
+      "Small"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "4742:9458",
+    "name": "Asset_Identifier/MF",
+    "variants": 4,
+    "props": {
+     "Type": [
+      "Default",
+      "hasBadge"
+     ],
+     "LogoSize": [
+      "Large",
+      "Small"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "4742:9517",
+    "name": "Asset_Identifier/Coin",
+    "variants": 4,
+    "props": {
+     "Type": [
+      "Default",
+      "hasBadge"
+     ],
+     "LogoSize": [
+      "Small",
+      "Large"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "8146:384",
+    "name": "Asset_Identifier/Forex",
+    "variants": 4,
+    "props": {
+     "Type": [
+      "Default",
+      "hasBadge"
+     ],
+     "LogoSize": [
+      "Small",
+      "Large"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "7257:2122",
+    "name": "Asset_Identifier/USstocks",
+    "variants": 2,
+    "props": {
+     "Show Label": "BOOLEAN",
+     "Type": [
+      "Default"
+     ],
+     "LogoSize": [
+      "Small",
+      "Large"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "7248:3413",
+    "name": "Asset_Identifier/Kantong",
+    "variants": 2,
+    "props": {
+     "Type": [
+      "Default"
+     ],
+     "LogoSize": [
+      "Small",
+      "Large"
+     ]
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Stepper",
+  "items": [
+   {
+    "id": "4362:309",
+    "name": "Stepper_Status",
+    "variants": 5,
+    "props": {
+     "Status": [
+      "Cancel",
+      "Done",
+      "During",
+      "Pre",
+      "Post"
+     ]
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Empty State",
+  "items": [
+   {
+    "id": "1081:4529",
+    "name": "Empty State",
+    "variants": 4,
+    "props": {
+     "Show Title": "BOOLEAN",
+     "Show Description": "BOOLEAN",
+     "Show Action": "BOOLEAN",
+     "↳ Illustration": "INSTANCE_SWAP",
+     "↳ Title": "TEXT",
+     "↳ Description": "TEXT",
+     "Show Illustration": "BOOLEAN",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Type": [
+      "In Screen",
+      "In Card"
+     ]
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Information Box",
+  "items": [
+   {
+    "id": "2279:9502",
+    "name": "Information Box",
+    "variants": 8,
+    "props": {
+     "↳ Description": "TEXT",
+     "↳ Title": "TEXT",
+     "Show Close": "BOOLEAN",
+     "Show Action": "BOOLEAN",
+     "Show Title": "BOOLEAN",
+     "↳ Action Text": "TEXT",
+     "Show Icon": "BOOLEAN",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Variant": [
+      "Neutral",
+      "Info",
+      "Warning",
+      "Error"
+     ]
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "List",
+  "items": [
+   {
+    "id": "1290:6869",
+    "name": "Standart/List_Title",
+    "variants": 1,
+    "props": {
+     "Show Filter/Sort": "BOOLEAN",
+     "Show Checkbox": "BOOLEAN"
+    },
+    "desc": null
+   },
+   {
+    "id": "4796:19442",
+    "name": "Watchlist/List_Title",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   },
+   {
+    "id": "4796:18530",
+    "name": "Standart/List_Item",
+    "variants": 2,
+    "props": {
+     "Show Label Identifier": "BOOLEAN",
+     "State": [
+      "Default",
+      "Skeleton"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "4796:19384",
+    "name": "Watchlist/List_Item",
+    "variants": 4,
+    "props": {
+     "Show Label Identifier": "BOOLEAN",
+     "State": [
+      "Default",
+      "Skeleton",
+      "SwipeRight",
+      "SwipeLeft"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "7973:3708",
+    "name": "[Proposed] Watchlist 2.0/List_Item",
+    "variants": 5,
+    "props": {
+     "Show Label Identifier": "BOOLEAN",
+     "State": [
+      "Default",
+      "Skeleton",
+      "SwipeRight",
+      "SwipeLeft",
+      "Recommendation"
+     ]
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Loading",
+  "items": [
+   {
+    "id": "1086:4587",
+    "name": "Spinner",
+    "variants": 4,
+    "props": {
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Size": [
+      "Large",
+      "Small"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "1086:4614",
+    "name": "Loading",
+    "variants": 1,
+    "props": {
+     "Show Text": "BOOLEAN",
+     "↳ Text": "TEXT"
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Pills",
+  "items": [
+   {
+    "id": "2255:8597",
+    "name": "SubAtom / Pills_Item",
+    "variants": 12,
+    "props": {
+     "Show Leading Icon": "BOOLEAN",
+     "↳ Choose Leading Icon": "INSTANCE_SWAP",
+     "Show Trailing Icon": "BOOLEAN",
+     "↳ Choose Trailing Icon": "INSTANCE_SWAP",
+     "Show Label": "BOOLEAN",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Selected": [
+      "Yes",
+      "No"
+     ],
+     "Size": [
+      "Large",
+      "Small",
+      "XSmall"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "2438:11740",
+    "name": "SubAtom / Outline_Pills_Item",
+    "variants": 24,
+    "props": {
+     "Show Leading Icon": "BOOLEAN",
+     "Show Trailing Icon": "BOOLEAN",
+     "↳ Choose Leading Icon": "INSTANCE_SWAP",
+     "↳ Choose Trailing Icon": "INSTANCE_SWAP",
+     "Show Label": "BOOLEAN",
+     "Show Add_Label": "BOOLEAN",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Selected": [
+      "Yes",
+      "No"
+     ],
+     "Disabled": [
+      "Yes",
+      "No"
+     ],
+     "Size": [
+      "Large",
+      "Small",
+      "XSmall"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "2255:8782",
+    "name": "Pills",
+    "variants": 2,
+    "props": {
+     "Theme": [
+      "Light",
+      "Dark"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "2438:11828",
+    "name": "Outline Pills",
+    "variants": 2,
+    "props": {
+     "Theme": [
+      "Light",
+      "Dark"
+     ]
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Tabs",
+  "items": [
+   {
+    "id": "2949:12051",
+    "name": "Fixed Tabs v2",
+    "variants": 3,
+    "props": {
+     "Menu": [
+      "2 Tabs",
+      "3 Tabs",
+      "4 Tabs"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "2949:12095",
+    "name": "Scrollable Tabs v2",
+    "variants": 3,
+    "props": {
+     "Menu": [
+      "4 Tabs",
+      "5 Tabs",
+      "10 Tabs"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "2949:12110",
+    "name": "SubAtom/Tabs_Item_v2",
+    "variants": 4,
+    "props": {
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Active": [
+      "True",
+      "False"
+     ]
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Top Bars",
+  "items": [
+   {
+    "id": "1064:4301",
+    "name": "Android Simple Top Bars",
+    "variants": 16,
+    "props": {
+     "Show Left Action": "BOOLEAN",
+     "Show Image": "BOOLEAN",
+     "Right Action 1": "BOOLEAN",
+     "Right Action 2": "BOOLEAN",
+     "Show Title": "BOOLEAN",
+     "↳ Title": "TEXT",
+     "Show Sub title": "BOOLEAN",
+     "↳ Sub Title": "TEXT",
+     "↳ Logo": "INSTANCE_SWAP",
+     "Show Logo": "BOOLEAN",
+     "Right Action 3": "BOOLEAN",
+     "Right Action Text": "BOOLEAN",
+     "   ↳ Action Text": "TEXT",
+     "Show Search Box": "BOOLEAN",
+     "Show Tabs": "BOOLEAN",
+     "Show Tab Control": "BOOLEAN",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Color": [
+      "White",
+      "Blue",
+      "Prime",
+      "Ajaib Crypto"
+     ],
+     "Overflow": [
+      "Yes",
+      "No"
+     ]
+    },
+    "desc": "Simple Top App bars display information and actions at the top of a screen, such as the page title and shortcuts to actions."
+   },
+   {
+    "id": "2788:11116",
+    "name": "iOS Simple Top Bars",
+    "variants": 16,
+    "props": {
+     "Show Left Action": "BOOLEAN",
+     "Show Image": "BOOLEAN",
+     "Right Action 1": "BOOLEAN",
+     "Right Action 2": "BOOLEAN",
+     "Show Title": "BOOLEAN",
+     "↳ Title": "TEXT",
+     "Show Sub title": "BOOLEAN",
+     "↳ Sub Title": "TEXT",
+     "↳ Logo": "INSTANCE_SWAP",
+     "Show Logo": "BOOLEAN",
+     "Right Action 3": "BOOLEAN",
+     "Right Action Text": "BOOLEAN",
+     "   ↳ Action Text": "TEXT",
+     "Show Search Box": "BOOLEAN",
+     "Show Tab Control": "BOOLEAN",
+     "Show Tabs": "BOOLEAN",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Color": [
+      "White",
+      "Blue",
+      "Prime",
+      "Ajaib Crypto"
+     ],
+     "Overflow": [
+      "Yes",
+      "No"
+     ]
+    },
+    "desc": "Simple Top App bars display information and actions at the top of a screen, such as the page title and shortcuts to actions."
+   },
+   {
+    "id": "1067:4512",
+    "name": "Search Top Bars",
+    "variants": 16,
+    "props": {
+     "Show Left Action": "BOOLEAN",
+     "Show Right Action": "BOOLEAN",
+     "↳ Icon Right Action": "INSTANCE_SWAP",
+     "↳ Icon Left Icon": "INSTANCE_SWAP",
+     "Show Tabs": "BOOLEAN",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Color": [
+      "White",
+      "Blue",
+      "Prime",
+      "Ajaib Crypto"
+     ],
+     "Overflow": [
+      "Yes",
+      "No"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "7286:4723",
+    "name": "[Deprecated] Android Main Top Bars v2",
+    "variants": 12,
+    "props": {
+     "Style": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "App": [
+      "Blue",
+      "Purple"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "7730:5452",
+    "name": "Android Main Top Bars Blue App v2.1 (New Branding Color)",
+    "variants": 12,
+    "props": {
+     "Style": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+     ],
+     "Pro": [
+      "False",
+      "True"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "8855:5709",
+    "name": "Android Main Top Bars Purple App v2",
+    "variants": 5,
+    "props": {
+     "Style": [
+      "1",
+      "2",
+      "3",
+      "5",
+      "6"
+     ]
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Carousel Indicator",
+  "items": [
+   {
+    "id": "3067:14391",
+    "name": "Pagination",
+    "variants": 12,
+    "props": {
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Type": [
+      "7",
+      "6",
+      "5",
+      "4",
+      "3",
+      "2"
+     ]
+    },
+    "desc": "An indicator component for cycling through elements—images or slides of text—in a carousel."
+   },
+   {
+    "id": "3543:15766",
+    "name": "Scrolling",
+    "variants": 6,
+    "props": {
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Position": [
+      "Center",
+      "Left",
+      "Right"
+     ]
+    },
+    "desc": "An indicator component for cycling through elements—images or slides of text—in a carousel."
+   }
+  ]
+ },
+ {
+  "page": "Navigation Bars",
+  "items": [
+   {
+    "id": "1198:7761",
+    "name": "Navigation Main App",
+    "variants": 16,
+    "props": {
+     "Show QRIS": "BOOLEAN",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Prime": [
+      "Yes",
+      "No"
+     ],
+     "Active Tab": [
+      "Beranda",
+      "Market",
+      "Portfolio",
+      "Menu"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "7154:249",
+    "name": "Navigation Alpha App",
+    "variants": 12,
+    "props": {
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Active Tab": [
+      "Beranda",
+      "Portfolio",
+      "Kripto",
+      "Saham AS",
+      "Trade",
+      "Feed"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "7286:6252",
+    "name": "Navigation Blue App V1.5 (Beta App) Lite",
+    "variants": 10,
+    "props": {
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Active Tab": [
+      "Beranda",
+      "Market",
+      "Feed",
+      "Portfolio",
+      "QRIS",
+      "QRI"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "7286:7112",
+    "name": "Navigation Blue App V1.5 (Beta App) Pro",
+    "variants": 12,
+    "props": {
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Active Tab": [
+      "Portfolio",
+      "Beranda",
+      "Market",
+      "Feed",
+      "Saham AS",
+      "QRI",
+      "QRIS"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "8800:1013",
+    "name": "Navigation Blue App V1.5.5 (Beta App) Pro",
+    "variants": 6,
+    "props": {
+     "Active Tab": [
+      "Beranda",
+      "Market",
+      "Saham AS",
+      "Cash",
+      "Feed",
+      "Portfolio"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "8911:603",
+    "name": "Navigation Blue App V2 (Beta App) Pro",
+    "variants": 6,
+    "props": {
+     "Active Tab": [
+      "Beranda",
+      "Investasi",
+      "Aset Kripto",
+      "Cash",
+      "Feed",
+      "Portfolio"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "7798:6876",
+    "name": "[Deprecated] Navigation Blue App V1 (Beta App) Lite",
+    "variants": 8,
+    "props": {
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Active Tab": [
+      "Beranda",
+      "Market",
+      "Feed",
+      "Portfolio"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "7808:523",
+    "name": "[Propose] Navigation Blue App V1.3 (Beta App) Lite - new color",
+    "variants": 8,
+    "props": {
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Active Tab": [
+      "Beranda",
+      "Market",
+      "Feed",
+      "Portfolio"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "7798:6981",
+    "name": "[Deprecated] Navigation Blue App V1 (Beta App) Pro",
+    "variants": 12,
+    "props": {
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "Active Tab": [
+      "Portfolio",
+      "Beranda",
+      "Market",
+      "Feed",
+      "Saham AS",
+      "Kripto"
+     ]
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Input",
+  "items": [
+   {
+    "id": "1001:286",
+    "name": "Password",
+    "variants": 44,
+    "props": {
+     "Label": [
+      "On",
+      "Off"
+     ],
+     "Text Hint": [
+      "On",
+      "Off"
+     ],
+     "State": [
+      "Enabled",
+      "Focus",
+      "Typing - Hide",
+      "Typing - Show",
+      "Error",
+      "Error Typing - Hide",
+      "Error Typing - Show",
+      "Filled - Hide",
+      "Filled - Show",
+      "Disabled - Hide",
+      "Disabled - Show"
+     ]
+    },
+    "desc": "An input that enables user to entering password.\n\n*Notes: The input is masked by default."
+   },
+   {
+    "id": "1170:5539",
+    "name": "Single Line",
+    "variants": 32,
+    "props": {
+     "     ↳ Text Hint": "TEXT",
+     "     ↳ Title Text": "TEXT",
+     "     ↳ Trailing Icon": "INSTANCE_SWAP",
+     "Show Trailing Icon": "BOOLEAN",
+     "     ↳ Leading Icon": "INSTANCE_SWAP",
+     "Show Leading Icon": "BOOLEAN",
+     "Placeholder Text": "TEXT",
+     "Show Text Hint": "BOOLEAN",
+     "Show Title": "BOOLEAN",
+     "Show Char Counter": "BOOLEAN",
+     "↳ Char Counter Text": "TEXT",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "State": [
+      "Default",
+      "Active",
+      "Typing",
+      "Filled",
+      "Disabled",
+      "Disabled Filled",
+      "Error - Typing",
+      "Error - Inactive"
+     ],
+     "Size": [
+      "40px",
+      "32px"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "1219:6874",
+    "name": "Amount",
+    "variants": 24,
+    "props": {
+     "Text Hint": "TEXT",
+     "Title Text": "TEXT",
+     "Trailing Icon": "INSTANCE_SWAP",
+     "Show Trailing Icon": "BOOLEAN",
+     "Leading Icon": "INSTANCE_SWAP",
+     "Show Leading Icon": "BOOLEAN",
+     "Placeholder Text": "TEXT",
+     "Show Text Hint": "BOOLEAN",
+     "Show Title": "BOOLEAN",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "State": [
+      "Default",
+      "Active",
+      "Typing",
+      "Filled",
+      "Error",
+      "Disabled"
+     ],
+     "Size": [
+      "Large",
+      "Small"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "1170:5749",
+    "name": "Multiple Line",
+    "variants": 12,
+    "props": {
+     "     ↳ Text Hint": "TEXT",
+     "     ↳ Title Text": "TEXT",
+     "Placeholder Text": "TEXT",
+     "Show Text Hint": "BOOLEAN",
+     "Show Title": "BOOLEAN",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "State": [
+      "Default",
+      "Active",
+      "Typing",
+      "Filled",
+      "Error",
+      "Disabled"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "1868:7567",
+    "name": "Stepper",
+    "variants": 24,
+    "props": {
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "State": [
+      "Default",
+      "Active/Typing",
+      "Filled",
+      "Error",
+      "Disabled",
+      "Disabled Filled"
+     ],
+     "Size": [
+      "40px",
+      "32px"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "4518:1927",
+    "name": "Date",
+    "variants": 12,
+    "props": {
+     "Show Text Hint": "BOOLEAN",
+     "     ↳ Text Hint": "TEXT",
+     "Show Title": "BOOLEAN",
+     "     ↳ Title Text": "TEXT",
+     "Placeholder": "TEXT",
+     "Theme": [
+      "Light",
+      "Dark"
+     ],
+     "State": [
+      "Default",
+      "Active",
+      "Typing",
+      "Filled",
+      "Error",
+      "Disabled"
+     ]
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Overlay",
+  "items": [
+   {
+    "id": "1039:2123",
+    "name": "Overlay",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Ticker",
+  "items": [
+   {
+    "id": "2074:7967",
+    "name": "Asset Ticker",
+    "variants": 8,
+    "props": {
+     "Show Icon": "BOOLEAN",
+     "Show Action": "BOOLEAN",
+     "Show Close": "BOOLEAN",
+     "Theme": [
+      "Dark",
+      "Light"
+     ],
+     "Variant": [
+      "Blue",
+      "Yellow",
+      "Red",
+      "Neutral"
+     ]
+    },
+    "desc": "Use this component as sticky information, for example sit right above docked button. Please maintain the width to be full widht."
+   }
+  ]
+ },
+ {
+  "page": "Beard",
+  "items": [
+   {
+    "id": "6281:821",
+    "name": "Bottom_Beard",
+    "variants": 1,
+    "props": {
+     "Show Left Icon": "BOOLEAN",
+     "Show Right Icon": "BOOLEAN"
+    },
+    "desc": null
+   },
+   {
+    "id": "6281:822",
+    "name": "Top_Beard",
+    "variants": 1,
+    "props": {
+     "Show Left Icon": "BOOLEAN",
+     "Show Right Icon": "BOOLEAN"
+    },
+    "desc": null
+   },
+   {
+    "id": "6285:688",
+    "name": "Beard StockCashback",
+    "variants": 1,
+    "props": {
+     "Show ic_Cashback": "BOOLEAN",
+     "Show ic_Chevron Right": "BOOLEAN"
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "Shortcut",
+  "items": [
+   {
+    "id": "7399:3671",
+    "name": "Shortcut_Item",
+    "variants": 1,
+    "props": {
+     "Product Name": "TEXT",
+     "Show Label": "BOOLEAN",
+     "Icon": "INSTANCE_SWAP"
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "TopArea",
+  "items": [
+   {
+    "id": "4809:21235",
+    "name": "Stock_TopArea",
+    "variants": 2,
+    "props": {
+     "Overflow": [
+      "No",
+      "Yes"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "4809:21236",
+    "name": "MF_TopArea",
+    "variants": 2,
+    "props": {
+     "Overflow": [
+      "No",
+      "Yes"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "4809:21237",
+    "name": "Bond_TopArea",
+    "variants": 2,
+    "props": {
+     "Overflow": [
+      "No",
+      "Yes"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "4809:21238",
+    "name": "Coin_TopArea",
+    "variants": 2,
+    "props": {
+     "Overflow": [
+      "No",
+      "Yes"
+     ]
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "OrderForm",
+  "items": [
+   {
+    "id": "4558:19401",
+    "name": "Stock_TakeProfitStopLoss",
+    "variants": 5,
+    "props": {
+     "Style": [
+      "Active",
+      "Inactive",
+      "SL inactive / TP active",
+      "SL active / TP inactive",
+      "SL inactive / TP inactive"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "6639:7283",
+    "name": "DTStock_TakeProfitStopLoss",
+    "variants": 5,
+    "props": {
+     "Style": [
+      "Active",
+      "Inactive",
+      "SL inactive / TP active",
+      "SL active / TP inactive",
+      "SL inactive / TP inactive"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "4558:20827",
+    "name": "Stock_OrderForm",
+    "variants": 20,
+    "props": {
+     "Show Other_trx_setting": "BOOLEAN",
+     "Type": [
+      "DayTrading",
+      "Long Term - Reguler",
+      "Long Term - Margin"
+     ],
+     "BP source": [
+      "Margin",
+      "Cash Limit",
+      "DT Limit",
+      "Cash",
+      "Trade Limit"
+     ],
+     "Buy/Sell Side": [
+      "Buy",
+      "Buy (No BP)",
+      "Sell",
+      "Sell (No Portfo)"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "4572:12921",
+    "name": "Stock_AutoOrderForm",
+    "variants": 6,
+    "props": {
+     "Type": [
+      "Reguler - Reguler",
+      "Reguler - Margin"
+     ],
+     "Buy/Sell Side": [
+      "Buy",
+      "Sell",
+      "Sell - No Portfo"
+     ]
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "AssetCard",
+  "items": [
+   {
+    "id": "4796:18587",
+    "name": "Bond_AssetCard",
+    "variants": 1,
+    "props": {
+     "Show Notifier": "BOOLEAN"
+    },
+    "desc": null
+   },
+   {
+    "id": "4796:19377",
+    "name": "MF_AssetCard",
+    "variants": 1,
+    "props": {
+     "Show Notifier": "BOOLEAN"
+    },
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "TechnicalStateTemplate",
+  "items": [
+   {
+    "id": "1186:5811",
+    "name": "Error Bottom Sheet",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   },
+   {
+    "id": "4908:12344",
+    "name": "USP Bottom Sheet Screenshot",
+    "variants": 1,
+    "props": {
+     "Show Pagination": "BOOLEAN"
+    },
+    "desc": null
+   },
+   {
+    "id": "5410:16203",
+    "name": "USP Bottom Sheet Illustration",
+    "variants": 1,
+    "props": {
+     "Show Pagination": "BOOLEAN"
+    },
+    "desc": null
+   },
+   {
+    "id": "4413:7748",
+    "name": "Success Bottom Sheet",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   },
+   {
+    "id": "4413:7991",
+    "name": "Failed Bottom Sheet",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   },
+   {
+    "id": "5410:25425",
+    "name": "Empty State Page",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   },
+   {
+    "id": "5410:25523",
+    "name": "Success Page",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   },
+   {
+    "id": "5410:25916",
+    "name": "Error Page",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   },
+   {
+    "id": "5410:25223",
+    "name": "Maintenance error Page",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   },
+   {
+    "id": "8978:6751",
+    "name": "Maintenance error Page 2",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   },
+   {
+    "id": "5410:25324",
+    "name": "Error Bottom Page",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   },
+   {
+    "id": "5410:24177",
+    "name": "Maintenance error Bottom Sheet",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   },
+   {
+    "id": "8978:4269",
+    "name": "Maintenance error Bottom Sheet 2",
+    "variants": 1,
+    "props": {},
+    "desc": null
+   }
+  ]
+ },
+ {
+  "page": "ButtonTemplate",
+  "items": [
+   {
+    "id": "1039:1813",
+    "name": "Docked Button",
+    "variants": 6,
+    "props": {
+     "Button Type 1": "INSTANCE_SWAP",
+     "Button Type 2": "INSTANCE_SWAP",
+     "Position": [
+      "1 Button",
+      "2 Buttons Stacked",
+      "2 Buttons Side By Side"
+     ],
+     "Shadow": [
+      "False",
+      "True"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "5410:12729",
+    "name": "Stock_Docked_Btn",
+    "variants": 2,
+    "props": {
+     "Show_LeftAction": "BOOLEAN",
+     "Type": [
+      "Buy",
+      "Buy/Sell"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "5410:13151",
+    "name": "MF_Docked_Btn",
+    "variants": 2,
+    "props": {
+     "Type": [
+      "Buy",
+      "Buy/Sell"
+     ]
+    },
+    "desc": null
+   },
+   {
+    "id": "5410:12812",
+    "name": "Bond_Docked_Btn",
+    "variants": 2,
+    "props": {
+     "Property 1": [
+      "Buy",
+      "Buy/Sell"
+     ]
+    },
+    "desc": null
+   }
+  ]
+ }
+]

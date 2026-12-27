@@ -1,0 +1,110 @@
+[
+ {
+  "name": "button",
+  "title": "Button",
+  "dependencies": [
+   "class-variance-authority",
+   "radix-ui"
+  ]
+ },
+ {
+  "name": "input",
+  "title": "Input",
+  "dependencies": []
+ },
+ {
+  "name": "password-input",
+  "title": "Password Input",
+  "dependencies": [
+   "lucide-react"
+  ],
+  "requires": [
+   "input"
+  ]
+ },
+ {
+  "name": "checkbox",
+  "title": "Checkbox",
+  "dependencies": [
+   "radix-ui",
+   "lucide-react"
+  ]
+ },
+ {
+  "name": "radio-group",
+  "title": "Radio Group",
+  "dependencies": [
+   "radix-ui"
+  ]
+ },
+ {
+  "name": "switch",
+  "title": "Toggle Switch",
+  "dependencies": [
+   "radix-ui"
+  ]
+ },
+ {
+  "name": "pills",
+  "title": "Pills",
+  "dependencies": [
+   "class-variance-authority",
+   "radix-ui"
+  ]
+ },
+ {
+  "name": "tabs",
+  "title": "Tabs",
+  "dependencies": [
+   "radix-ui"
+  ]
+ },
+ {
+  "name": "information-box",
+  "title": "Information Box",
+  "dependencies": [
+   "class-variance-authority",
+   "lucide-react"
+  ]
+ },
+ {
+  "name": "alert",
+  "title": "Alert",
+  "dependencies": [
+   "class-variance-authority",
+   "lucide-react"
+  ]
+ },
+ {
+  "name": "asset-ticker",
+  "title": "Asset Ticker",
+  "dependencies": [
+   "class-variance-authority",
+   "lucide-react"
+  ]
+ },
+ {
+  "name": "label",
+  "title": "Label",
+  "dependencies": [
+   "class-variance-authority"
+  ]
+ },
+ {
+  "name": "stepper-status",
+  "title": "Stepper Status",
+  "dependencies": [
+   "lucide-react"
+  ]
+ },
+ {
+  "name": "spinner",
+  "title": "Spinner",
+  "dependencies": []
+ },
+ {
+  "name": "coachmark",
+  "title": "Coachmark",
+  "dependencies": []
+ }
+]

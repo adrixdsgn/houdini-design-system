@@ -1,0 +1,429 @@
+[
+ {
+  "group": "Ajaib Logo",
+  "name": "PT KTI - Kagum Teknologi Indonesia Logo",
+  "variant": "Color=Blue, Tagline=Yes",
+  "figmaId": "271:80",
+  "file": "pt-kti-kagum-teknologi-indonesia-logo-color-blue-tagline-yes.svg"
+ },
+ {
+  "group": "Ajaib Logo",
+  "name": "PT TTI - Takjub Teknologi Indonesia",
+  "variant": "Color=Blue, Tagline=Yes",
+  "figmaId": "276:56",
+  "file": "pt-tti-takjub-teknologi-indonesia-color-blue-tagline-yes.svg"
+ },
+ {
+  "group": "Ajaib Logo",
+  "name": "PT AFA - Ajaib Futures Asia",
+  "variant": "Color=Blue, Tagline=Yes",
+  "figmaId": "2120:17",
+  "file": "pt-afa-ajaib-futures-asia-color-blue-tagline-yes.svg"
+ },
+ {
+  "group": "Ajaib Logo",
+  "name": "Prime Logo",
+  "variant": "Color=White",
+  "figmaId": "363:1661",
+  "file": "prime-logo-color-white.svg"
+ },
+ {
+  "group": "Ajaib Logo",
+  "name": "PT ASA - Ajaib Sekuritas Asia Logo",
+  "variant": "Color=Blue, Tagline=Yes",
+  "figmaId": "270:50",
+  "file": "pt-asa-ajaib-sekuritas-asia-logo-color-blue-tagline-yes.svg"
+ },
+ {
+  "group": "Ajaib Logo",
+  "name": "PT ATI - Ajaib Teknologi Indonesia Logo",
+  "variant": "Color=Blue, Tagline=Yes",
+  "figmaId": "271:67",
+  "file": "pt-ati-ajaib-teknologi-indonesia-logo-color-blue-tagline-yes.svg"
+ },
+ {
+  "group": "Ajaib Logo",
+  "name": "Brand Logo",
+  "variant": "Color=White",
+  "figmaId": "240:144",
+  "file": "brand-logo-color-white.svg"
+ },
+ {
+  "group": "Ajaib Logo",
+  "name": "Brand Logo",
+  "variant": "Color=Blue",
+  "figmaId": "240:158",
+  "file": "brand-logo-color-blue.svg"
+ },
+ {
+  "group": "Ajaib Logo",
+  "name": "Icon Logo",
+  "variant": "Color=White",
+  "figmaId": "240:138",
+  "file": "icon-logo-color-white.svg"
+ },
+ {
+  "group": "Ajaib Logo",
+  "name": "Icon Logo",
+  "variant": "Color=Blue",
+  "figmaId": "240:152",
+  "file": "icon-logo-color-blue.svg"
+ },
+ {
+  "group": "Buying Power",
+  "name": "Reguler",
+  "variant": "",
+  "figmaId": "505:1638",
+  "file": "reguler.svg"
+ },
+ {
+  "group": "Buying Power",
+  "name": "IPO",
+  "variant": "",
+  "figmaId": "2281:344",
+  "file": "ipo.svg"
+ },
+ {
+  "group": "Buying Power",
+  "name": "Day Trading",
+  "variant": "",
+  "figmaId": "505:1645",
+  "file": "day-trading.svg"
+ },
+ {
+  "group": "Buying Power",
+  "name": "Margin",
+  "variant": "",
+  "figmaId": "505:1660",
+  "file": "margin.svg"
+ },
+ {
+  "group": "Buying Power",
+  "name": "Saldo RDN",
+  "variant": "",
+  "figmaId": "506:1641",
+  "file": "saldo-rdn.svg"
+ },
+ {
+  "group": "Buying Power",
+  "name": "Dana Kripto",
+  "variant": "",
+  "figmaId": "483:1635",
+  "file": "dana-kripto.svg"
+ },
+ {
+  "group": "Buying Power",
+  "name": "FX Balance",
+  "variant": "",
+  "figmaId": "2863:10",
+  "file": "fx-balance.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "ShoopePay",
+  "variant": "",
+  "figmaId": "1407:2127",
+  "file": "shoopepay.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "LinkAja",
+  "variant": "",
+  "figmaId": "1407:2128",
+  "file": "linkaja.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "Shopee",
+  "variant": "",
+  "figmaId": "3265:131",
+  "file": "shopee.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "Tokopedia",
+  "variant": "",
+  "figmaId": "3265:130",
+  "file": "tokopedia.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "Traveloka",
+  "variant": "",
+  "figmaId": "3265:129",
+  "file": "traveloka.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "Tiket.com",
+  "variant": "",
+  "figmaId": "3265:128",
+  "file": "tiket-com.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "DANA",
+  "variant": "",
+  "figmaId": "1:71",
+  "file": "dana.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "Gopay",
+  "variant": "",
+  "figmaId": "1:83",
+  "file": "gopay.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "OVO",
+  "variant": "",
+  "figmaId": "1:78",
+  "file": "ovo.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "BI -Fast",
+  "variant": "",
+  "figmaId": "222:18",
+  "file": "bi-fast.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "Ajaib Bank",
+  "variant": "",
+  "figmaId": "474:1636",
+  "file": "ajaib-bank.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "Bumi Arta",
+  "variant": "",
+  "figmaId": "448:1641",
+  "file": "bumi-arta.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "Seabank",
+  "variant": "",
+  "figmaId": "106:56",
+  "file": "seabank.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "BNI",
+  "variant": "",
+  "figmaId": "106:24",
+  "file": "bni.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "Bank Neo Commerce",
+  "variant": "",
+  "figmaId": "1:67",
+  "file": "bank-neo-commerce.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "Bank Jago",
+  "variant": "",
+  "figmaId": "1:63",
+  "file": "bank-jago.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "Mandiri",
+  "variant": "",
+  "figmaId": "1:44",
+  "file": "mandiri.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "BRI",
+  "variant": "",
+  "figmaId": "1:42",
+  "file": "bri.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "BCA",
+  "variant": "",
+  "figmaId": "1:27",
+  "file": "bca.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "PermataBank",
+  "variant": "",
+  "figmaId": "1:5",
+  "file": "permatabank.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "Default Bank",
+  "variant": "",
+  "figmaId": "1:69",
+  "file": "default-bank.svg"
+ },
+ {
+  "group": "Payment",
+  "name": "Flip",
+  "variant": "",
+  "figmaId": "1:73",
+  "file": "flip.svg"
+ },
+ {
+  "group": "Crypto",
+  "name": "SOL - Solana",
+  "variant": "",
+  "figmaId": "246:435",
+  "file": "sol-solana.svg"
+ },
+ {
+  "group": "Crypto",
+  "name": "DOGE - Dogecoin",
+  "variant": "",
+  "figmaId": "246:426",
+  "file": "doge-dogecoin.svg"
+ },
+ {
+  "group": "Crypto",
+  "name": "MATIC - Matic",
+  "variant": "",
+  "figmaId": "246:428",
+  "file": "matic-matic.svg"
+ },
+ {
+  "group": "Crypto",
+  "name": "ETH - Ethereum",
+  "variant": "",
+  "figmaId": "246:425",
+  "file": "eth-ethereum.svg"
+ },
+ {
+  "group": "Crypto",
+  "name": "CRO - Cronos",
+  "variant": "",
+  "figmaId": "726:1720",
+  "file": "cro-cronos.svg"
+ },
+ {
+  "group": "Crypto",
+  "name": "ETC - Ethereum Classic",
+  "variant": "",
+  "figmaId": "726:1729",
+  "file": "etc-ethereum-classic.svg"
+ },
+ {
+  "group": "Crypto",
+  "name": "TON - Toncoin",
+  "variant": "",
+  "figmaId": "2125:18",
+  "file": "ton-toncoin.svg"
+ },
+ {
+  "group": "Bonds",
+  "name": "ST - Sukuk Negara Tabungan",
+  "variant": "",
+  "figmaId": "1740:757",
+  "file": "st-sukuk-negara-tabungan.svg"
+ },
+ {
+  "group": "Bonds",
+  "name": "SBR - Saving Bonds Retail",
+  "variant": "",
+  "figmaId": "1740:758",
+  "file": "sbr-saving-bonds-retail.svg"
+ },
+ {
+  "group": "Bonds",
+  "name": "SR - Sukuk Ritel",
+  "variant": "",
+  "figmaId": "1740:754",
+  "file": "sr-sukuk-ritel.svg"
+ },
+ {
+  "group": "Bonds",
+  "name": "ORI - Obligasi Negara Ritel",
+  "variant": "",
+  "figmaId": "1740:756",
+  "file": "ori-obligasi-negara-ritel.svg"
+ },
+ {
+  "group": "Bonds",
+  "name": "FR - Obligasi Fixed Rate",
+  "variant": "",
+  "figmaId": "1740:755",
+  "file": "fr-obligasi-fixed-rate.svg"
+ },
+ {
+  "group": "Commodities",
+  "name": "Corn (CBOT)",
+  "variant": "",
+  "figmaId": "1748:1048",
+  "file": "corn-cbot.svg"
+ },
+ {
+  "group": "Commodities",
+  "name": "Gold Spot",
+  "variant": "",
+  "figmaId": "1748:1077",
+  "file": "gold-spot.svg"
+ },
+ {
+  "group": "Commodities",
+  "name": "Silver Spot",
+  "variant": "",
+  "figmaId": "1748:1103",
+  "file": "silver-spot.svg"
+ },
+ {
+  "group": "Commodities",
+  "name": "WTI Crude Oil (Nymex)",
+  "variant": "",
+  "figmaId": "1748:1129",
+  "file": "wti-crude-oil-nymex.svg"
+ },
+ {
+  "group": "Commodities",
+  "name": "Natural Gas",
+  "variant": "",
+  "figmaId": "1748:962",
+  "file": "natural-gas.svg"
+ },
+ {
+  "group": "Commodities",
+  "name": "Copper (Comex)",
+  "variant": "",
+  "figmaId": "1748:1032",
+  "file": "copper-comex.svg"
+ },
+ {
+  "group": "Regulator",
+  "name": "Kominfo",
+  "variant": "",
+  "figmaId": "2135:176",
+  "file": "kominfo.svg"
+ },
+ {
+  "group": "Regulator",
+  "name": "Kementrian Perindustrian",
+  "variant": "",
+  "figmaId": "2135:191",
+  "file": "kementrian-perindustrian.svg"
+ },
+ {
+  "group": "Regulator",
+  "name": "BAPPEBTI",
+  "variant": "",
+  "figmaId": "2135:370",
+  "file": "bappebti.svg"
+ },
+ {
+  "group": "Regulator",
+  "name": "Kementrian Perdagangan",
+  "variant": "",
+  "figmaId": "2135:153",
+  "file": "kementrian-perdagangan.svg"
+ }
+]
