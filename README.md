@@ -112,7 +112,7 @@ const lato = Lato({ subsets: ["latin"], weight: ["400", "700", "900"] })
 
 ## Data provenance
 
-`data/` and `public/logos/` were extracted from the single-file export `houdini-design-system.html`,
+`data/` and `public/logos/` were extracted from a single-file HTML export (no longer in this repository),
 compiled from three Figma files on 27 Dec 2026. There is no automatic Figma sync: where this differs
 from Figma, Figma wins.
 
